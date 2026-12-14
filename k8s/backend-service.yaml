@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: flask-backend
+spec:
+  type: ClusterIP            # only reachable inside the cluster
+  selector:
+    app: flask-backend
+  ports:
+    - port: 5000
+      targetPort: 5000
